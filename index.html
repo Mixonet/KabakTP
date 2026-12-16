@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кабак 'Тухлая Пиранья' - Град Апрок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="sign-holder">
+            <!-- 3D вывеска -->
+            <div class="tavern-sign" tabindex="0">
+                <span class="city-label">Вольный Град Апрок - Нижний Квартал</span>
+                <h1>Кабак «Тухлая Пиранья»</h1>
+            </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Навигация по кабаку">
+            <a href="#menu">Бар</a>
+            <a href="#krocht-corner">Воспитать Штрафника Кашола</a>
+            <a href="#rules">Правила пребывания в заведении</a>
+        </nav>
+    </header>
+
+    <main class="wrapper">
+        <section class="intro-stone">
+            <h2>Это - легендарное место в городе, все после прибытия в Град идут сюда. Пришли и Вы.</h2>
+            <p>
+                Серые стены Апрока видели всякое, но наши дубовые столы на пару со штрафниками - ещё больше. 
+                Стряхивайте пепел с плаща у входа, сложите в бочку своё оружие и подходите к палачу-трактирщику. 
+                Держи кошель ближе к рёбрам. Медняки принимаем только не гнутые.
+            </p>
+        </section>
+
+        <!-- Бар -->
+        <section class="booze-section" id="menu">
+            <h2>Ассортимент палача-трактирщика</h2>
+            <p class="section-hint">Наведите/нажмите, чтобы узнать настоящую правду о пойле.</p>
+
+            <div class="cards-grid">
+                <article class="drink-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="drink-tag">Для элиты и Вантамулия Мандрамара. На остальное у него аллергия.</span>
+                            <h3>Грелландское вино</h3>
+                            <p class="price">200 медняков</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>Грелландское вино</h3>
+                            <p>Густое, терпкое, синеватого цвета, привезённое контрабандой через 'чёрные обозы'. Единственное в Апроке питьё, после которого наутро все зубы остаются на месте и не трещит башка.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="drink-tag">Пиво для работяг и просто желающих отдохнуть от суеты городской.</span>
+                            <h3>Апроковское пиво</h3>
+                            <p class="price">10 медняков</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>Апроковское пиво</h3>
+                            <p>Мутно-серое, как речная вода у городских стоков. Зато дешёвое, пенное и удовлетворяет суровых работяг Нижнего и Среднего кварталов.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <span class="drink-tag">На свой страх и риск. Зато быстро даёт в голову.</span>
+                            <h3>Пойло Крочтов</h3>
+                            <p class="price">40 медняков</p>
+                        </div>
+                        <div class="card-back">
+                            <h3>Пойло Крочтов</h3>
+                            <p>Эксклюзив. Гонится на смеси из забродившых фруктов, Ичперских потрошках и старых портянках. Палач за последствия не отвечает.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Дать подзатыльник крочту (есть бинд) -->
+        <section class="krocht-section" id="krocht-corner">
+            <div class="krocht-desc">
+                <h2>Поломой Кашол снова пытался умыкнуть грелландское вино</h2>
+                <p>
+                    Местные крочты совсем обнаглели - мало того что работают в кабаке они за провинности, 
+                    так ещё и наглости хватает свои локаторы греть у хозяйской бочки. Отвесьте ему лечебный подзатыльник, чтобы шёл мыть кружки.
+                </p>
+                <p class="slap-counter-box">Выдано подзатыльников: <strong id="slap-count">0</strong></p>
+            </div>
+
+            <div class="krocht-stage">
+                <!-- Зажимаем кнопку / самого крочта для CSS трансформации удара -->
+                <button type="button" class="slap-trigger" id="slap-btn" aria-label="Дать подзатыльник крочту">
+                    <span class="hit-badge">Шлёп!</span>
+                   
+                    <div class="krocht-figure">
+                        <div class="ear ear-left"></div>
+                        <div class="ear ear-right"></div>
+                        
+                        <div class="krocht-head">
+                            <div class="forehead-wrinkle"></div>
+                            <div class="eyes-row">
+                                <div class="eye-bruise">
+                                    <div class="eyeball"></div>
+                                </div>
+                                <div class="eye-bruise">
+                                    <div class="eyeball"></div>
+                                </div>
+                            </div>
+                            <div class="krocht-nose"></div>
+                            <div class="krocht-mouth"></div>
+                        </div>
+                    </div>
+
+                    <span class="btn-caption">Нажмите, чтобы отвесить подзатыльник</span>
+                </button>
+                <p class="krocht-speech" id="krocht-phrase">"Вроде никто не видит, можно чуть бухнуть с барского стола..."</p>
+            </div>
+        </section>
+
+        <!-- Спойлер -->
+        <aside class="rules-board" id="rules">
+            <input type="checkbox" id="toggle-rules" class="rules-check">
+            <label for="toggle-rules" class="rules-btn">Развернуть кабацкий устав Града Апрок</label>
+            
+            <div class="rules-paper">
+                <ol>
+                    <li>Топоры и арбалеты с луками оставлять в бочке у входа. Ножи короче ладони за оружие не считаются.</li>
+                    <li>Крочтов кормить со стола строго воспрещается - а уж тем более спаивать. потом не избавишься от попрошаек-паразитов.</li>
+                    <li>Кто сломает табурет - платит 20 медняков за порчу казённого леса.</li>
+                </ol>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="bottom-footer">
+        <p><<<Хорошо сидеть в трактире, а во всём остальном мире скука злоба и вражда - нам такая жизнь чужда (с)>>></p>
+    </footer>
+
+    <script>
+        // Небольшой скрипт чисто для живого счетчика и смены реплик крочта, вся анимация в scss
+        const btn = document.getElementById('slap-btn');
+        const countEl = document.getElementById('slap-count');
+        const phraseEl = document.getElementById('krocht-phrase');
+        let slaps = 0;
+
+        const phrases = [
+            '"Ай! За что по ушам-то?!"',
+            '"Мою я кружки, мою! Не стукай! Ну не стукай!"',
+            '"Ух, башка гудит хуже колокола в Апроке..."',
+            '"Пожалуюсь я Вантамулию, вот увидишь!"',
+            '"Ладно-ладно, не трогал я твоё Грелландское!"'
+        ];
+
+        btn.addEventListener('click', () => {
+            slaps++;
+            countEl.textContent = slaps;
+            phraseEl.textContent = phrases[slaps % phrases.length];
+        });
+    </script>
+</body>
+</html>
